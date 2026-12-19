@@ -8,8 +8,10 @@ npm run build
 npm start
 ```
 
-Connect a WebSocket client to `ws://localhost:8080`. Set the `PORT`
-environment variable to use another port (0 selects an available port).
+The server listens on `0.0.0.0` (all IPv4 network interfaces), using port
+`8080` by default. Set the `PORT` environment variable to use another port
+(0 selects an available port). Connect using `ws://<server-address>:<port>`,
+for example `ws://localhost:8080` from the same machine.
 Every 10 ms the server broadcasts JSON, for example:
 
 ```json

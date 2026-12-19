@@ -5,7 +5,7 @@ if (!/^\d+$/.test(portText) || Number(portText) > 65535) {
   throw new Error("PORT must be an integer between 0 and 65535");
 }
 
-const server = new WebSocketServer({ port: Number(portText) });
+const server = new WebSocketServer({ host: "0.0.0.0", port: Number(portText) });
 let counter = 0;
 
 const timer = setInterval(() => {
@@ -22,7 +22,7 @@ const timer = setInterval(() => {
 server.on("listening", () => {
   const address = server.address();
   if (address && typeof address !== "string") {
-    console.log(`WebSocket server listening on port ${address.port}`);
+    console.log(`WebSocket server listening on ${address.address}:${address.port}`);
   }
 });
 

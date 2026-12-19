@@ -15,7 +15,7 @@ test("broadcasts a shared counter that advances without clients", { timeout: 500
   const lines = createInterface({ input: child.stdout });
   t.after(() => lines.close());
   const [line] = await once(lines, "line");
-  const match = /listening on port (\d+)/.exec(line);
+  const match = /listening on 0\.0\.0\.0:(\d+)/.exec(line);
   assert.ok(match, `Unexpected server output: ${line}`);
   const url = `ws://127.0.0.1:${match[1]}`;
 

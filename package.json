@@ -1,0 +1,23 @@
+{
+  "name": "ts_websocketservertimestamp",
+  "version": "1.0.0",
+  "description": "WebSocket timestamp and counter broadcaster",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.1.2"
+  }
+}

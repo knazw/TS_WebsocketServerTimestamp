@@ -17,7 +17,7 @@ const timer = setInterval(() => {
       });
     }
   }
-}, 10);
+}, 100);
 
 server.on("listening", () => {
   const address = server.address();
